@@ -1,0 +1,144 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Glowing Background Aura Radial Gradient -->
+    <path
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="100"
+                android:centerY="100"
+                android:gradientRadius="70"
+                android:type="radial">
+                <item android:color="#26FFDF00" android:offset="0.0"/>
+                <item android:color="#00101828" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Concentric Wave Rings (Fundary Gold Brand Lines) -->
+    <path
+        android:pathData="M100,100m-82,0a82,82 0,1 1,164 0a82,82 0,1 1,-164 0"
+        android:strokeWidth="1"
+        android:strokeColor="#20FFDF00"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M100,100m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"
+        android:strokeWidth="1"
+        android:strokeColor="#25F59E0B"
+        android:fillColor="#00000000" />
+
+    <!-- Main Obsidian Vault Box -->
+    <path
+        android:pathData="M40,75 C40,65 48,58 58,58 L142,58 C152,58 160,65 160,75 L160,135 C160,145 152,152 142,152 L58,152 C48,152 40,145 40,135 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="58"
+                android:endX="160"
+                android:endY="152"
+                android:type="linear">
+                <item android:color="#1F2937" android:offset="0.0"/>
+                <item android:color="#0F172A" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="40"
+                android:startY="58"
+                android:endX="160"
+                android:endY="152"
+                android:type="linear">
+                <item android:color="#FFDF00" android:offset="0.0"/>
+                <item android:color="#D97706" android:offset="0.5"/>
+                <item android:color="#B45309" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top Flap Accent Line -->
+    <path
+        android:pathData="M40,88 C70,102 130,102 160,88"
+        android:strokeWidth="2"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="40"
+                android:startY="88"
+                android:endX="160"
+                android:endY="88"
+                android:type="linear">
+                <item android:color="#FFDF00" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold Lock Clasp Badge -->
+    <path
+        android:pathData="M115,95 L145,95 C150,95 154,99 154,104 L154,124 C154,129 150,133 145,133 L115,133 C110,133 106,129 106,124 L106,104 C106,99 110,95 115,95 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="106"
+                android:startY="95"
+                android:endX="154"
+                android:endY="133"
+                android:type="linear">
+                <item android:color="#FFF7AD" android:offset="0.0"/>
+                <item android:color="#F59E0B" android:offset="0.6"/>
+                <item android:color="#B45309" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lock Keyhole -->
+    <path
+        android:pathData="M130,109 A5,5 0,1,0 130,119 A5,5 0,1,0 130,109 Z"
+        android:fillColor="#0F172A" />
+
+    <!-- 24K Gold Coin Floating Above (with Fundary "F" Monogram) -->
+    <path
+        android:pathData="M100,28 A24,24 0,1,0 100,76 A24,24 0,1,0 100,28 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="76"
+                android:startY="28"
+                android:endX="124"
+                android:endY="76"
+                android:type="linear">
+                <item android:color="#FFF7AD" android:offset="0.0"/>
+                <item android:color="#FFDF00" android:offset="0.4"/>
+                <item android:color="#D97706" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M100,32 A20,20 0,1,0 100,72 A20,20 0,1,0 100,32 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- "F" Monogram in Coin -->
+    <path
+        android:pathData="M94,44 L106,44 M94,44 L94,60 M94,52 L103,52"
+        android:strokeWidth="3"
+        android:strokeColor="#78350F"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Floating Gold & Mint Sparkles -->
+    <path
+        android:pathData="M52,38 L55,45 L62,48 L55,51 L52,58 L49,51 L42,48 L49,45 Z"
+        android:fillColor="#FFDF00" />
+    <path
+        android:pathData="M152,42 L154,47 L159,49 L154,51 L152,56 L150,51 L145,49 L150,47 Z"
+        android:fillColor="#34D399" />
+    <path
+        android:pathData="M165,115 L166.5,119 L170.5,120.5 L166.5,122 L165,126 L163.5,122 L159.5,120.5 L163.5,119 Z"
+        android:fillColor="#60A5FA" />
+</vector>
